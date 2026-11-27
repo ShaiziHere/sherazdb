@@ -1,0 +1,26 @@
+SHERAZ DB — Professional SEO package
+Website: https://sherazdb.vercel.app/
+
+Included:
+- index.html: SEO metadata and JSON-LD added; original page design/content retained.
+- robots.txt
+- sitemap.xml
+- site.webmanifest
+
+Deployment:
+1. Replace the current deployed index.html with this package's index.html.
+2. Put robots.txt, sitemap.xml and site.webmanifest in the public root so they resolve at:
+   https://sherazdb.vercel.app/robots.txt
+   https://sherazdb.vercel.app/sitemap.xml
+   https://sherazdb.vercel.app/site.webmanifest
+3. IMPORTANT: The original page references the profile image as 11.png.
+   Upload the matching 11.png to the website root. The Open Graph/Twitter preview
+   metadata also points to https://sherazdb.vercel.app/11.png.
+4. Deploy the updated files to Vercel.
+5. In Google Search Console, add/verify sherazdb.vercel.app and submit:
+   https://sherazdb.vercel.app/sitemap.xml
+6. Use URL Inspection for https://sherazdb.vercel.app/ and request indexing.
+
+Notes:
+- SEO metadata helps search engines understand the page; ranking and indexing are not guaranteed.
+- Keep the profile image filename exactly 11.png, or update the image references if you rename it.
